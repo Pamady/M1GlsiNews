@@ -11,7 +11,7 @@ $categories = $pdo->query("SELECT * FROM Categorie")
     <meta charset="UTF-8">
     <title>MGLSI News</title>
 
-    <link rel="stylesheet" href="/GlsiNews/css/style.css">
+    <link rel="stylesheet" href="/GlsiNews/v1-sans-mvc/css/style.css">
 </head>
 
 <body>
